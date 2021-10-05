@@ -1,9 +1,11 @@
 # Branch management
-## master
+### master
 　never commit directly.
 
-## develop
+### develop
  make branch from this 'develop'.
 
-# Branch names rule
+## Branch names rule
  make your branch name from Issues.
+ ex) Issue name : #1 
+     then, branch name must be #1.

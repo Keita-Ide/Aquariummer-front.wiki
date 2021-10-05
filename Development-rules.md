@@ -1,4 +1,5 @@
 # Branch management
+## major branch
 ### master
 　never commit directly.
 
